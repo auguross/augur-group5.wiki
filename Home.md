@@ -10,7 +10,7 @@
 [Database](https://github.com/computationalmystic/augur-group5/wiki/Database)
 
 
-[Deployment Environment](https://github.com/computationalmystic/augur-group5/wiki/Deployment-Environemnt)
+[Deployment Environment](https://github.com/computationalmystic/augur-group5/wiki/Deployment-Environment)
 
 
 [ERD](https://github.com/computationalmystic/augur-group5/wiki/ERD)
