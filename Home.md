@@ -13,6 +13,9 @@
 [Deployment Environment](https://github.com/computationalmystic/augur-group5/wiki/Deployment-Environment)
 
 
+[Design Document](https://github.com/computationalmystic/augur-group5/wiki/Design-Document
+
+
 [ERD](https://github.com/computationalmystic/augur-group5/wiki/ERD)
 
 
