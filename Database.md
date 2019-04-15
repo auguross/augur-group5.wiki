@@ -1,4 +1,4 @@
-//Database creation schema
+# Database creation schema
 
 
 CREATE TABLE IF NOT EXISTS Languages (
@@ -25,7 +25,7 @@ CREATE TABLE IF NOT EXISTS Users (
 ***
 
 
-//Dummy Data
+#Dummy Data
 
 
 INSERT INTO Languages (Extension, LineCount, Users, Ratio) 
