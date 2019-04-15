@@ -79,7 +79,7 @@ Adding a metric that displays the history of users watching the project will all
 
 The number of watchers could affect the development of a project. For example, if a project spikes from 100 watchers to 8,000 within a few months the community manager may feel the need to enlist more contributors to meet the higher demand.
 
-##Triggers 
+## Triggers 
 The community manager is using Augur to examine a project.
 
 ## Actors 
