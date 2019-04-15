@@ -19,4 +19,5 @@ at the moment, it will only print to the terminal, but the goal is for this func
 ## Pseudocode
 https://pastebin.com/KDneiQaf
 
-//end of pseudocode
+## How the different software components communicate
+under construction please wear a hard hat
