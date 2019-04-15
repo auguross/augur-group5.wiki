@@ -15,11 +15,11 @@ If there are no files in the project, then this function does not display any us
 ## Failed End Condition:
 There is an error interpreting which file corresponds to which language, or there is a front-end issue in displaying the data.
 ## Steps of Execution (Requirements):
-* •	Create an array (empty) of objects containing:
-* * o	the languages that are used in the project
-* * o	that languages correlating number of lines for the project
-* * o	the users that have contributed with this language
-* •	For each new file that uses that language, count the lines and update that language in the array
-* •	This information is then available via the augur website
-* * o	On a bar chart or similar style graph, the number of lines of the project written in each language is shown.
-* * o	When the corresponding button is clicked, the ratio of lines per user of a given language is computed and shown.
+* 	Create an array (empty) of objects containing:
+* * 	the languages that are used in the project
+* * 	that languages correlating number of lines for the project
+* * 	the users that have contributed with this language
+* 	For each new file that uses that language, count the lines and update that language in the array
+* 	This information is then available via the augur website
+* * 	On a bar chart or similar style graph, the number of lines of the project written in each language is shown.
+* * 	When the corresponding button is clicked, the ratio of lines per user of a given language is computed and shown.
