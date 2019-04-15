@@ -19,4 +19,7 @@
 [ERD](https://github.com/computationalmystic/augur-group5/wiki/ERD)
 
 
+[Function Stubs](https://github.com/computationalmystic/augur-group5/wiki/Function Stubs)
+
+
 [Use Cases](https://github.com/computationalmystic/augur-group5/wiki/Use-Cases)
