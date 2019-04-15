@@ -1,6 +1,6 @@
 # Use Case 1 – Lines per Language Ratio
 ## Description:
-This function will scrape the file extensions of all the files in a project in order to determine what language that file is in. It computes the lines in each file and adds it to the total per language. It will display this information, along with the number of lines per user per language on a bar chart.
+This function must scrape the file extensions of all the files in a project in order to determine what language that file is in. It must compute the lines in each file and adds it to the total per language. It then must display this information, along with the number of lines per user per language on a bar chart.
 ## Triggers:
 Clicking the ‘View Lines per Language Ratio” button
 ## Actors:
