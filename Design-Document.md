@@ -23,4 +23,4 @@ https://pastebin.com/KDneiQaf
 under construction please wear a hard hat
 
 ## Sprint 2 Diagram
-![Diagram](https://drive.google.com/open?id=1nNk2qV0f5EpgzHcfpj377WHSXP_Qh6wQ)
+![Diagram](https://drive.google.com/file/d/1nNk2qV0f5EpgzHcfpj377WHSXP_Qh6wQ/view?usp=sharing)
