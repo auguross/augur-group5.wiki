@@ -21,3 +21,6 @@ https://pastebin.com/KDneiQaf
 
 ## How the different software components communicate
 under construction please wear a hard hat
+
+## Sprint 2 Diagram
+![Diagram](https://drive.google.com/open?id=1nNk2qV0f5EpgzHcfpj377WHSXP_Qh6wQ)
