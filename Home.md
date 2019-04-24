@@ -54,7 +54,7 @@ VALUES ("HackLord77", "James", "PythonMaster@hotmail.com", "Computers Inc.");
 INSERT INTO USERS (Username, RealName, Email, OrgName)
 VALUES ("KeyboardCleric", "Cody", "CodysGmail@gmail.com", "Computers Inc.");
 
-#Design Document
+# Design Document
 ## Data sources from Github API
 ### Repositories
 https://developer.github.com/v3/repos/
