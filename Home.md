@@ -73,6 +73,10 @@ Find matching fileExtension in languagesUsed and add additional lines and contri
 ### printRatios(languagesUsed)
 at the moment, it will only print to the terminal, but the goal is for this function to eventually be able to call the necessary functions to update the graphs that will appear on the front-end website on our server.
 
+## Languages
+* Python
+* SQL
+
 ## Pseudocode
 https://pastebin.com/KDneiQaf
 
